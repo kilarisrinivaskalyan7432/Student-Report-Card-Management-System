@@ -21,3 +21,7 @@ A complete **console-based Student Management System** built using **pure Python
 - Works even if file is missing or corrupted
 
 ### File Structure
+student-report-card-system/
+├── main.py          Main program (run this)
+├── students.txt     Auto-created database file
+└── README.md        This file
